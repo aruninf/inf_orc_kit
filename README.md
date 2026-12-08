@@ -402,3 +402,6 @@ Based on `flutter_ocr_kit` by Robert Chuang.
 ## License
 
 Apache License 2.0 (see LICENSE)
+
+---
+**Author & Keywords:** Arun Kumar (`aruninf`) · `arunandroid` · `androidarun` · `arun android` · `arundidauli` · `android arun` · `arun kumar`
